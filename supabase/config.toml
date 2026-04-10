@@ -1,0 +1,7 @@
+project_id = "qprjddapjycvghxjjlht"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.generate-content]
+verify_jwt = false
